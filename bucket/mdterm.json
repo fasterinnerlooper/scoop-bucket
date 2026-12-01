@@ -6,18 +6,14 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/fasterinnerlooper/mdterm/releases/download/v1.3.0/mdterm-win-x64.zip",
-      "hash": ""
+      "hash": "9250123827abb634b4ff29239e1962a1c300b8d0bf2add37c1755ac722c41d4c"
     }
   },
   "bin": "mdterm.exe",
-  "checkver": {
-    "github": "https://github.com/fasterinnerlooper/mdterm",
-    "replace": "$version"
-  },
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": "https://github.com/fasterinnerlooper/mdterm/releases/download/v1.3.0/mdterm-win-x64.zip"
+        "url": "https://github.com/fasterinnerlooper/mdterm/releases/download/v$version/mdterm-win-x64.zip"
       }
     }
   }
