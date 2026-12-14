@@ -1,16 +1,16 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "description": "Render Markdown files beautifully in the terminal",
   "homepage": "https://github.com/fasterinnerlooper/mdterm",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/fasterinnerlooper/mdterm/releases/download/v1.5.0/mdterm-win-x64.zip",
-      "hash": "fe18c529e70c330cbfadeb1f43d4a3c49f620836b10d9aae5d93ec3c883f0e2f"
+      "url": "https://github.com/fasterinnerlooper/mdterm/releases/download/v1.6.0/mdterm-win-x64.zip",
+      "hash": "cbe32f69aa4886e58778a7dd30d800d451d3876026b2088b6fda42c97caac741"
     },
     "arm64": {
-      "url": "https://github.com/fasterinnerlooper/mdterm/releases/download/v1.5.0/mdterm-win-arm64.zip",
-      "hash": "ee7f75c6db0c92443fc8151edbdbdbdba29ea22d66eab048e46e28fc81481028"
+      "url": "https://github.com/fasterinnerlooper/mdterm/releases/download/v1.6.0/mdterm-win-arm64.zip",
+      "hash": "cc735e9783911ac421282002a033f4288415b5caff84dd30658b93aca8e77100"
     }
   },
   "bin": "mdterm.exe",
